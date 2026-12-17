@@ -111,3 +111,21 @@ npm test
 | GET | `/api/reports?date=YYYY-MM-DD` | Yes | Daily, month-to-date, and previous-month stats |
 
 Send the token as `Authorization: Bearer <token>`.
+
+
+## Screenshots
+
+### Registration Page
+![Registration Page](./ScreenShots/Registration.png)
+
+### Login Page
+![Login Page](./ScreenShots/Login.png)
+
+### Dashboard
+![Dashboard](./ScreenShots/Dashboard.png)
+
+### Readings Page
+![Readings Page](./ScreenShots/Readings.png)
+
+### Reports Page
+![Reports Page](./ScreenShots/Reports.png)
